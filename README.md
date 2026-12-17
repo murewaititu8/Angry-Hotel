@@ -1,3 +1,50 @@
+# Angry Hotel (working title: Alibi Hotel prototype)
+
+A one-scene physics launcher in Unity 6 (Universal 2D). You pull a bird back on a slingshot, let go, and knock grumpy hotel managers off their wooden towers. Five birds per level. Managers give 2 points and luggage trunks give 5, so the best score in Level01 is 11. The score number turns from dark green to neon green as you get closer to 11.
+
+Made for the Applied AI course (W14 submission). The code was built with the Cline agent in VS Code and the Unity MCP, following a written plan (docs/PLAN.md). Parts were edited directly from a Claude chat, and the logs name which parts. The images were made with Gemini Notebook. The music is a loop synthesised in code. See Vibe_coding_log.pdf and Image_log.pdf in the submission folder.
+
+## Run it
+
+Option A: packaged build. Unzip the file in `Build/` and open the app. On macOS the first launch may need a right-click, then Open.
+
+Option B: from the project.
+1. Install Unity Hub and the editor **6000.6.10f1**.
+2. Clone this repo into a folder whose path has no spaces, then Unity Hub > Add > Add project from disk.
+3. Open `Assets/Scenes/Main.unity` and press Play. Wait for the first import to finish before running.
+
+## How to play
+
+- Click Start.
+- Press and hold on the bird at the slingshot, drag back (the dotted line shows the flight path), and release.
+- Knock down all 3 managers with 5 birds to win. The round-reset button (top right) and the Replay buttons restart the level.
+- Space is not used. Mouse only.
+
+## Tests
+
+Window > General > Test Runner > EditMode > Run All. `SmokeTests` (1 test) and `GameRulesTests` (7 tests) should all pass. The game-rule tests fail if you change the bird count, launch power, the 2 and 5 point values, the health order of blocks, or the Level01 layout.
+
+## Where things are
+
+| Path | What it is |
+|---|---|
+| `Assets/Scripts/Tuning.cs` | Every game number |
+| `Assets/Scripts/GameManager.cs` | Start, Replay, Win and Lose, score, music, borders |
+| `Assets/Scripts/Bird.cs`, `SlingshotLauncher.cs`, `AimPreview.cs` | Drag, launch and aim dots |
+| `Assets/Scripts/Breakable.cs`, `Target.cs` | Damage from impacts, managers, scoring hooks |
+| `Assets/Scripts/Scoring.cs` | Score maximum and green shading |
+| `Assets/Prefabs/` | Bird, Target, WoodPlank, WoodTrunk, Level01 |
+| `Assets/Resources/` | Music loop and the dazed manager sprite |
+| `docs/PLAN.md`, `docs/TODO.md`, `docs/DECISIONS.md` | The plan, stage status and every decision |
+| `AGENTS.md` | Rules the agent reads at the start of every task |
+
+## Known limits
+
+- One level only. Block health and launch power were not tuned with a stopwatch.
+- The Unity bridge was not connected during some stages, so those checks were done by the user by hand (see the logs).
+
+---
+
 # Lantern Hollow: Unity starter
 
 The starting point for the class "Vibe Coding a 2D Game with an AI Agent" (Unity edition).
