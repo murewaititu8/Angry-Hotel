@@ -28,3 +28,12 @@
 
 ## Not now
 No menus, no save system, no multiplayer.
+
+## Project override: Alibi Hotel prototype (added 2026-12-16)
+
+This project is now an Angry Birds-type prototype. The plan is in docs/PLAN.md. Where this section conflicts with the lines above, this section wins.
+- The "Not now: No menus" line no longer applies. The plan requires a Start menu, a HUD, and Win and Lose panels.
+- You may create the files, prefabs and scene objects that docs/PLAN.md names. That counts as a small change to named files.
+- You may enter and exit Play mode through the Unity MCP tools when docs/PLAN.md asks for a Play mode check. If Play mode fails or hangs once, mark the check "manual" and stop.
+- Game numbers still live in Tuning.cs. Add new constants there. Do not change MoveSpeed, Gravity or JumpSpeed.
+- Everything else above still applies: block namespaces, C# 9, never edit existing tests, never delete assets or scenes, keep .meta files, no git commit, stop on repeated errors.
