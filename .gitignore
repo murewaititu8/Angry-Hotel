@@ -115,3 +115,6 @@ InitTestScene*.unity*
 
 # macOS
 .DS_Store
+
+# Submission folder (not part of the game repo)
+/Submission/
