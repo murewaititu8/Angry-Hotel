@@ -6,7 +6,7 @@ Made for the Applied AI course (W14 submission). The code was built with the Cli
 
 ## Run it
 
-Option A: packaged build. Unzip the file in `Build/` and open the app. On macOS the first launch may need a right-click, then Open.
+Option A: packaged build (macOS). It is not stored in this repo; it is `Build/angry_hotel.zip` in the submission folder. Unzip it and open `angry_hotel.app`. The build is not signed, so the first launch may need a right-click, then Open (the steps are in `Build/README.txt`).
 
 Option B: from the project.
 1. Install Unity Hub and the editor **6000.6.10f1**.
