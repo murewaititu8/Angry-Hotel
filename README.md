@@ -2,7 +2,7 @@
 
 A one-scene physics launcher in Unity 6 (Universal 2D). You pull a bird back on a slingshot, let go, and knock grumpy hotel managers off their wooden towers. Five birds per level. Managers give 2 points and luggage trunks give 5, so the best score in Level01 is 11. The score number turns from dark green to neon green as you get closer to 11.
 
-Made for the Applied AI course (W14 submission). The code was built with the Cline agent in VS Code and the Unity MCP, following a written plan (docs/PLAN.md). Parts were edited directly from a Claude chat, and the logs name which parts. The images were made with Gemini Notebook. The music is a loop synthesised in code. See Vibe_coding_log.pdf and Image_log.pdf in the submission folder.
+Made for the Applied AI course (W14 submission). The code was built with the Cline agent in VS Code and the Unity MCP, following a written plan (docs/PLAN.md). Parts were edited directly from a Claude chat, and the logs name which parts. The images were made with ChatGPT (three) and Gemini Notebook (eight). The music is a loop synthesised in code. See Vibe_coding_log.pdf and Image_log.pdf in the submission folder.
 
 ## Run it
 
